@@ -1,0 +1,26 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: root
+    password: 123456
+  alioss:
+    endpoint: oss-cn-guangzhou.aliyuncs.com
+    access-key-id: YOUR_OSS_ACCESS_KEY_ID
+    access-key-secret: YOUR_OSS_ACCESS_KEY_SECRET
+    bucket-name: web--save
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
+    #password:  未修改conf文件中密码，未设置密码
+  wechat:
+    appid: YOUR_WECHAT_APP_ID
+    secret: YOUR_WECHAT_SECRET
+  ai:
+    api-key: YOUR_AI_API_KEY
+    base-url: https://api.deepseek.com
+    model: deepseek-chat
+    enabled: true
